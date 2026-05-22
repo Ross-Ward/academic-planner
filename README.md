@@ -1,3 +1,5 @@
+![academic-planner](./public/banner.svg)
+
 # Academic Planner - Research Project Management Platform
 
 A comprehensive web application for managing academic research projects, facilitating communication between students and supervisors, and tracking progress throughout the academic journey.
